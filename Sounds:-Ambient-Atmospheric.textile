@@ -3,12 +3,12 @@ All sounds can be played and manipulated with the /playsound <soundname> command
 As of v1.1.0, ambient and atmospheric sounds have been implemented as placeholders -- they have a default range of 16 blocks with falloff. This will be changed in a future release. Their names will remain the same.
 
 **Sounds List**
-bq. do2.ambient.drone.deepfrost.random
-bq. do2.ambient.drone.deepfrost.random1
-bq. do2.ambient.drone.deepfrost.random2
-bq. do2.ambient.drone.set1.random
-bq. do2.atmospherics.cavegust.random
-bq. do2.atmospherics.ghostlywhisper.random
-bq. do2.atmospherics.icecracks.random
-bq. do2.atmospherics.metalcreak.random
-bq. do2.atmospherics.woodcreak.random
+do2.ambient.drone.deepfrost.random
+do2.ambient.drone.deepfrost.random1
+do2.ambient.drone.deepfrost.random2
+do2.ambient.drone.set1.random
+do2.atmospherics.cavegust.random
+do2.atmospherics.ghostlywhisper.random
+do2.atmospherics.icecracks.random
+do2.atmospherics.metalcreak.random
+do2.atmospherics.woodcreak.random
