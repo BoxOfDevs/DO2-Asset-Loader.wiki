@@ -1,0 +1,26 @@
+All sounds can be played and manipulated with the /playsound <soundname> command. There is no capitalization in sound names. In instances where there are multiple versions of a sound to pick from, the number of versions is replaced with "random" and all versions are randomized.
+
+As of v1.1.0, event sounds have been implemented as placeholders -- they have a default range of 16 blocks with falloff and are categorized as "neutral". This will be changed in a future release. Their names will remain the same.
+
+**Sounds List**
+* do2.artifact.artifactretrieval
+* do2.card.recycle.random
+* do2.clank.clankblocked.set1.random
+* do2.currency.crownconversion.random
+* do2.currency.frostemberpurchase.random
+* do2.deepfrost.openingexplosion
+* do2.difficulty.deadly
+* do2.difficulty.deepfrost
+* do2.difficulty.easy
+* do2.difficulty.hard
+* do2.difficulty.medium
+* do2.dungeontaunt.1
+* do2.entrance.doordrone.set1.4
+* do2.hazard.hazardblocked.set1.random
+* do2.hazard.hazardtrigger.set1.random
+* do2.heartbeat.1
+* do2.holloween.entrancetune.random
+* do2.holloween.failure.random
+* do2.holloween.success.1
+* do2.shulker.loaded.1
+* do2.shulker.loaded.tick.thud
