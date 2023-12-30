@@ -1,0 +1,10 @@
+To add this addon to your world, follow the following steps:
+# Download the latest .mcaddon from the "releases page":https://github.com/BoxOfDevs/DO2-Asset-Loader/releases/
+# Once downloaded, open your download manager or file manager, and click on the .mcaddon file
+# If prompted, select "Open In: Minecraft"
+# Allow minecraft to automatically open and the addon to import into your game
+# Either create a new world or edit an existing world. In that menu, navigate to the Resource Packs tab.
+# Activate the Decked Out 2 Asset Loader resource pack. The behavior pack will automatically activate too.
+# You're all set! The addon is installed and added to your world, ready for use.
+
+If updating the version of the addon -- edit the world, then activate the latest version and remove the older version. The old version can be deleted from your game in in-game settings --> storage. 
