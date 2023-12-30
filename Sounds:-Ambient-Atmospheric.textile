@@ -1,6 +1,6 @@
 All sounds can be played and manipulated with the /playsound <soundname> command. There is no capitalization in sound names. In instances where there are multiple versions of a sound to pick from, the number of versions is replaced with "random" and all versions are randomized. Deepfrost Drones have 18 tracks (rather than the usual 9 or fewer), so it has been split into .random (all 18), and .random1/.random2 (each of which having 9), to replicate the in-game "9 tracks per dropper" randomization. 
 
-As of v1.1.0, ambient and atmospheric sounds have been implemented as placeholders -- they have a default range of 16 blocks with falloff. This will be changed in a future release. Their names will remain the same.
+As of v1.1.0, ambient and atmospheric sounds have been implemented as placeholders -- they have a default range of 16 blocks with falloff and are categorized as "neutral". This will be changed in a future release. Their names will remain the same.
 
 **Sounds List**
 do2.ambient.drone.deepfrost.random
