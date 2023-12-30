@@ -1,0 +1,6 @@
+Welcome to the DO2-Asset-Loader wiki! This is a usage guide for this addon covering Currently-Implemented features.
+
+The addon currently has 61 implemented sounds, using over 150 individual audio files.
+Additional features and changes are planned; see the Discussions tab for more.
+
+To see full lists of available sounds and limitations with their usage, view the Sounds pages in the sidebar.
