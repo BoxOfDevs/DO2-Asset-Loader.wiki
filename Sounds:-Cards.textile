@@ -1,4 +1,4 @@
-All sounds can be played and manipulated with the /playsound <soundname> command. There is no capitalization in sound names.
+All sounds can be played and manipulated with the /playsound <soundname> command. There is no capitalization in sound names. These will eventually be designed to be triggered directly at the card processor, without needing the encoding system as used on java.
 
 As of v1.0.2, card sounds have been implemented as placeholders -- they have a default range of 16 blocks with falloff and are categorized as "neutral". This will be changed in a future release. Their names will remain the same.
 
