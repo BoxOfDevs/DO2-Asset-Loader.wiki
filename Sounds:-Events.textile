@@ -1,6 +1,6 @@
 All sounds can be played and manipulated with the /playsound <soundname> command. There is no capitalization in sound names. A target should be selected in order to hear the sound properly, using either the /playsound's built in targeting system or the /execute command. In instances where there are multiple versions of a sound to pick from, the number of versions is replaced with "random" and all versions are randomized.
 
-As of v1.1.0, event sounds have been implemented as placeholders -- they have a default range of 16 blocks with falloff and are categorized as "neutral". This will be changed in a future release. Their names will remain the same.
+As of v1.2.0, event sounds have been implemented fully with 256 block range and intention of targeting the player when playing the sounds. All sounds are currently categorized as neutral, which *may* be changed in a future release.
 
 **Sounds List**
 * do2.artifact.artifactretrieval
