@@ -1,0 +1,3 @@
+As of 1.2.0, all treasure items, keys, and tomes are implemented as placeholders. The names of the items are not stylized accurately, but this should not impact the gameplay experience. This will be fixed in the future. This change will not break existing items.
+
+Treasure items, keys, and victory tomes can be found through the creative inventory or by searching for them with the /give command. This also includes both the bomb and the rusty repair kit, but does not include the halloween pumpkins. These are simply items, much as they were in the original Decked Out. 

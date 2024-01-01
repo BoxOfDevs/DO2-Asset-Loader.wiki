@@ -1,3 +1,0 @@
-As of 1.2.0, all treasure items and tomes are implemented as placeholders. The names of the items are not stylized accurately, but this should not impact the gameplay experience. This will be fixed in the future. This change will not break existing items.
-
-Treasure items and victory tomes can be found through the creative inventory or by searching for them with the /give command. These are simply items, much as they were in the original Decked Out. 
