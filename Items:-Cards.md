@@ -1,0 +1,3 @@
+As of 1.2.0, all card items are implemented as placeholders. The original resource pack has cards separated into different layers; for these placeholders, only the description half of the card has been implemented. Additionally, the names are only the names of the cards, without coloring or additional stylization. This will be fixed in the future through a simple texture change. This change will not break existing items.
+
+Cards can be found through the creative inventory or by searching for them with the /give command. Cards are simply items, much as they were in the original Decked Out. 
