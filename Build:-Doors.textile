@@ -2,10 +2,10 @@ Both the Front Entry Door and the Level 1 Entry Door are fully implemented.
 
 *Front Entry Door*
 The front entry door is made up of 11 blocks.
-bq. entry_door_frame
-bq. entry_door_core
-bq. entry_door_1
-bq. entry_door_2, and through entry_door_9. 
+entry_door_frame
+entry_door_core
+entry_door_1
+entry_door_2, and through entry_door_9. 
 These are all individually animated blocks.
 This should be animated with command blocks in accordance with the original dungeon's sequence, ideally using the /setblock command along with delays in each command block for timing -- unless you have your own personal preferred method.
 First the 9 frame blocks, followed by the core, and then all 9 of the door blocks in the center (replacing the core).
