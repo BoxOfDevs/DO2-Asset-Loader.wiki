@@ -16,6 +16,7 @@ As of v1.2.0, event sounds have been implemented fully with 256 block range and 
 * do2.difficulty.medium
 * do2.dungeontaunt.1
 * do2.entrance.doordrone.set1.4
+* do2.gameover.dungeonreset
 * do2.hazard.hazardblocked.set1.random
 * do2.hazard.hazardtrigger.set1.random
 * do2.heartbeat.1
