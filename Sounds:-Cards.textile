@@ -23,6 +23,7 @@ As of v1.2.0, card sounds have been implemented fully with 256 block range and i
 * do2.moment.of.clarity
 * do2.nimble.looting
 * do2.pay.to.win
+* do2.pirates.booty
 * do2.quickstep
 * do2.reckless.charge
 * do2.second.wind
