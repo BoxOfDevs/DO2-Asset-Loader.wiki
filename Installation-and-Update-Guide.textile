@@ -5,6 +5,8 @@ To add this addon to your world, follow the following steps:
 # Allow minecraft to automatically open and the addon to import into your game
 # Either create a new world or edit an existing world. In that menu, navigate to the Resource Packs tab.
 # Activate the Decked Out 2 Asset Loader resource pack. The behavior pack will automatically activate too.
+# Navigate to the Experimental Features tab (or that section of the Game tab) in the world menu, and enable Beta APIs and Holiday Creator Features.
+# Allow the game to copy the world -- this new Experimental world will be your main world to play on.
 # You're all set! The addon is installed and added to your world, ready for use.
 
 If updating the version of the addon -- edit the world, then activate the latest version and remove the older version. The old version can be deleted from your game in in-game settings --> storage. 
