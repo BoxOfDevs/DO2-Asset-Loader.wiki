@@ -1,0 +1,5 @@
+As of v1.4.0, TangoTek's Dungeon Master hood is implemented. This can be obtained by running /give @s bridge:do2_hood, or by searching for The Dungeon Master's Hood in the creative inventory. It works best with default skins or TangoTek's skin. It may not work with every skin, just as the original version on the Hermitcraft server did not work with every skin. This is based off of an Iron Helmet.
+
+Additionally, all treasure items have been implemented with full stylization -- frozen shards, embers, coins, crowns, each level's keys, the bomb, and the victory tome. These are all plain items, like the original decked out.
+
+The Rusty Repair Kit has been implemented with full stylization and functionality -- it can indeed be used to repair an iron golem. It is not an iron ingot.
