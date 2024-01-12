@@ -2,8 +2,8 @@ Ember and Crown shops use custom blocks to prevent against armor stand issues.
 You can access these blocks via the /setblock command for all items in each shop.
 It can be autofilled, like /setblock <coords> bridge:<autofill>, where you fill in the coords yourself and allow the tab-autocomplete to autofill. 
 Here are some examples.
-/setblock ~~~ bridge:crowns_do_key6_64
+`/setblock ~~~ bridge:crowns_do_key6_64`
 > "Crowns" implies that its rotation is for the crowns shop. This is the item name for the master's key.
-/setblock ~~~ bridge:ember_cash_cow
+`/setblock ~~~ bridge:ember_cash_cow`
 > "Ember" implies that the block's rotation is for the ember shop. This is the item name for the cash cow card.
-/setblock ~~~ bridge:crowns_frozenshard6
+`/setblock ~~~ bridge:crowns_frozenshard6`
