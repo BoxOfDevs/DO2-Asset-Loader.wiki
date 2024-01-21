@@ -1,6 +1,6 @@
 All sounds can be played and manipulated with the /playsound <soundname> command. There is no capitalization in sound names. A target should be selected in order to hear the sound properly, using either the /playsound's built in targeting system or the /execute command. These will eventually be designed to be triggered directly at the card processor, without needing the encoding system as used on java.
 
-As of v1.3.0, card sounds have been implemented fully with 256 block range and intention of targeting the player when playing the sounds. All sounds are currently categorized as neutral, which *may* be changed in a future release.
+As of v1.3.0, card sounds have been implemented fully with 256 block range and intention of targeting the player when playing the sounds. All sounds are currently categorized as neutral (and can be adjusted via the "Sounds" category in the in-game settings' Audio Tab), which *may* be changed in a future release.
 
 **Sounds List**
 * do2.adrenaline.rush
