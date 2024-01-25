@@ -2,6 +2,8 @@ All sounds can be played and manipulated with the /playsound <soundname> command
 
 As of v1.3.0, ambient and atmospheric sounds have been implemented fully with 256 block range and intention of targeting the player when playing the sounds. All sounds are currently categorized as neutral (and can be adjusted via the "Sounds" category in the in-game settings' Audio Tab), which *may* be changed in a future release.
 
+NOTE: In v1.7.0, ambient and event sounds for Evokers were removed, so they are Silent, matching the Java silenced evokers. Unrelated, evokers now have 500 health for the same reason, matching java's invulnerable evokers.
+
 **Sounds List**
 * do2.ambient.drone.deepfrost.random
 * do2.ambient.drone.deepfrost.random1
