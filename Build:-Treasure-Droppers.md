@@ -14,4 +14,4 @@ To create the halloween pumpkin with proper stylization, it is recommended to pl
 
 All of the above items can be found through the creative inventory or the /give command.
 
-Please note that this refill system ONLY applies to droppers that eject Vertically (upwards), and ONLY applies to the items listed above. All other droppers, and all other items, will need to be manually refilled.
+Please note that this refill system ONLY applies to droppers that eject Vertically (upwards), and ONLY applies to the items listed above. All other droppers, and all other items, will need to be manually refilled with a backstock or by players.
